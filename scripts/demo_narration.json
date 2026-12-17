@@ -1,0 +1,56 @@
+[
+  {
+    "id": "intro",
+    "action": "title",
+    "narration": "A seller sends two years of accounts in a PDF. How quickly can we tell if the business is growing?",
+    "caption": "Is the business growing?"
+  },
+  {
+    "id": "sample",
+    "action": "choose_sample",
+    "narration": "Let's open the twenty twenty five report for a fictional childcare business. The extractor finds twenty five lines across three statements.",
+    "caption": "One sample PDF · 3 statements · 25 lines"
+  },
+  {
+    "id": "tables",
+    "action": "show_tables",
+    "narration": "Here are the original figures, page by page. We can trace each amount back to the seller's wording and note number.",
+    "caption": "Trace each figure back to the original page"
+  },
+  {
+    "id": "mapping",
+    "action": "show_mapping",
+    "narration": "Each line gets a standard account name and a confidence score. For example, the app matches trade and other receivables to the shorter name, receivables.",
+    "caption": "See the original name, the match and its confidence score"
+  },
+  {
+    "id": "validation",
+    "action": "show_checks",
+    "narration": "The app checks that the totals add up. Assets match liabilities plus equity at one million dollars. All twenty one checks pass.",
+    "caption": "21 checks passed · The balance sheet balances"
+  },
+  {
+    "id": "comparison",
+    "action": "compare_years",
+    "narration": "Revenue grew from nine hundred and sixty thousand dollars in twenty twenty four to one point two million the following year. That's up twenty five per cent.",
+    "caption": "FY24 to FY25 · Revenue rose 25% to A$1.2 million"
+  },
+  {
+    "id": "cash",
+    "action": "show_cash",
+    "narration": "Did that growth bring in cash? Cash from operations rose by forty thousand dollars, reaching two hundred thousand.",
+    "caption": "Operating cash flow rose from A$160,000 to A$200,000"
+  },
+  {
+    "id": "export",
+    "action": "download_excel",
+    "narration": "One click downloads an Excel workbook. The team can review both years alongside the original figures, the account matches and the checks.",
+    "caption": "Download all three statements and the reports in Excel"
+  },
+  {
+    "id": "outro",
+    "action": "credits",
+    "narration": "Now we can ask the seller what drove that growth, with the figures close at hand.",
+    "caption": "What drove the growth?"
+  }
+]
