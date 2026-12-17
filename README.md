@@ -1,8 +1,6 @@
 # Financial Statement PDF to Excel Extractor
 
-<!-- INLINE VIDEO URL -->
-
-[![Preview of the Financial Statement PDF to Excel Extractor dashboard](docs/media/demo-preview.gif)](docs/media/demo.mp4)
+https://github.com/user-attachments/assets/8cd7c65e-8194-43ad-9c9d-ee078f9105cc
 
 [▶ Watch the full demo with narration and captions (MP4, 1 min 18 sec)](docs/media/demo.mp4)
 
