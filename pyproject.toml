@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fs_pdf_extractor"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+  "pdfplumber>=0.11", "pandas>=2", "rapidfuzz>=3", "PyYAML>=6",
+  "openpyxl>=3.1", "reportlab>=4", "streamlit>=1.40"
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+fs-extract = "fs_pdf_extractor.cli:main"
+
+[tool.setuptools]
+packages = ["fs_pdf_extractor", "fs_pdf_extractor.chart"]
+package-dir = {fs_pdf_extractor = "src/fs_pdf_extractor", "fs_pdf_extractor.chart" = "mapping"}
+
+[tool.setuptools.package-data]
+"fs_pdf_extractor.chart" = ["*.yaml"]
